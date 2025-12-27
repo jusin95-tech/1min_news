@@ -1,0 +1,8 @@
+{
+  "name": "Shorts News Generator",
+  "description": "Transform any YouTube link into a viral 1-minute news shorts script and high-quality 9:16 thumbnail.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
